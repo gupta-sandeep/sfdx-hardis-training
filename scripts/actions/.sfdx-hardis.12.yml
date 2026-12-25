@@ -14,7 +14,7 @@ commandsPostDeploy:
     parameters:
       className: CrewCapacityBatch
       jobName: Helios crew capacity nightly
-      cronExpression: 0 0 2 * * ? (every night at 02:00)
+      cronExpression: 0 0 2 * * ?
     runOnlyOnceByOrg: true
     context: process-deployment-only
 commandsPreDeploy:
